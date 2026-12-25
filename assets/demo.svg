@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="396" viewBox="0 0 560 396" role="img" aria-label="Matrix Walker terminal session">
+<rect x=".5" y=".5" width="559" height="395" rx="10" fill="#0d1117" stroke="#30363d"/>
+<path d="M1 36V11A10 10 0 0 1 11 1H549A10 10 0 0 1 559 11V36Z" fill="#161b22"/>
+<rect x="1" y="36" width="558" height="2" fill="#22d3ee"/>
+<circle cx="20" cy="19" r="6" fill="#ff5f57"/><circle cx="40" cy="19" r="6" fill="#febc2e"/><circle cx="60" cy="19" r="6" fill="#28c840"/>
+<text x="280.0" y="23" text-anchor="middle" fill="#8b949e" font-family="monospace" font-size="13">matrix-walker</text>
+<g font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#e6edf3">
+<text x="24" y="64" xml:space="preserve" style="white-space:pre"><tspan fill="#8b949e">$ python3 main.py</tspan></text>
+<text x="24" y="84" xml:space="preserve" style="white-space:pre">Enter rows and columns, then each row on its own line.</text>
+<text x="24" y="104" xml:space="preserve" style="white-space:pre">Size: <tspan fill="#22d3ee" font-weight="bold">3 3</tspan></text>
+<text x="24" y="124" xml:space="preserve" style="white-space:pre">Row 1: <tspan fill="#22d3ee" font-weight="bold">1 2 3</tspan></text>
+<text x="24" y="144" xml:space="preserve" style="white-space:pre">Row 2: <tspan fill="#22d3ee" font-weight="bold">4 5 6</tspan></text>
+<text x="24" y="164" xml:space="preserve" style="white-space:pre">Row 3: <tspan fill="#22d3ee" font-weight="bold">7 8 9</tspan></text>
+<text x="24" y="184" xml:space="preserve" style="white-space:pre">Row-wise   : 1 2 3 4 5 6 7 8 9</text>
+<text x="24" y="204" xml:space="preserve" style="white-space:pre">Column-wise: 1 4 7 2 5 8 3 6 9</text>
+<text x="24" y="224" xml:space="preserve" style="white-space:pre">Zigzag     : 1 2 3 6 5 4 7 8 9</text>
+<text x="24" y="244" xml:space="preserve" style="white-space:pre">Spiral     : 1 2 3 6 9 8 7 4 5</text>
+<text x="24" y="264" xml:space="preserve" style="white-space:pre">Diagonals  : [[1], [2, 4], [3, 5, 7], [6, 8], [9]]</text>
+<text x="24" y="284" xml:space="preserve" style="white-space:pre">Transpose  :</text>
+<text x="24" y="304" xml:space="preserve" style="white-space:pre">1 4 7</text>
+<text x="24" y="324" xml:space="preserve" style="white-space:pre">2 5 8</text>
+<text x="24" y="344" xml:space="preserve" style="white-space:pre">3 6 9</text>
+<text x="24" y="364" xml:space="preserve" style="white-space:pre">Diagonal sums: 15 15</text>
+</g>
+</svg>
